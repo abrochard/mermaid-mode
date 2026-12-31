@@ -230,7 +230,7 @@
   "Create live-editor string for browser access.
 
 DIAGRAM is a string of mermaid-js code to be displayed in the live-editor."
-  (concat "https://mermaid-js.github.io/mermaid-live-editor/#/edit/"
+  (concat "https://mermaid.live/edit#base64:"
           (replace-regexp-in-string "\n" ""
                                     (mermaid--base64-encode-multibyte-string
                                      (format "{\"code\":%s,\"mermaid\":{\"theme\":\"default\"},\"updateEditor\":false}"
